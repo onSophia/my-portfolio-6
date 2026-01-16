@@ -18,7 +18,6 @@ body {
     background-color: var(--white);
     color: var(--primary);
     overflow-x: hidden;
-    /* Важно для анимаций, чтобы не было горизонтального скролла */
 }
 
 h1,
@@ -59,7 +58,6 @@ h3 {
     color: var(--accent);
 }
 
-/* Корзина */
 .cart-btn {
     position: relative;
     cursor: pointer;
@@ -86,7 +84,6 @@ h3 {
     font-weight: bold;
 }
 
-/* Центр: Ссылки */
 .nav-list {
     display: flex;
     list-style: none;
@@ -119,7 +116,6 @@ h3 {
     width: 100%;
 }
 
-/* Правая часть */
 .nav-right {
     display: flex;
     justify-content: flex-end;
@@ -127,7 +123,6 @@ h3 {
     gap: 25px;
 }
 
-/* Бургер */
 .menu-toggle {
     display: none;
     cursor: pointer;
@@ -154,7 +149,7 @@ h3 {
     transform: translateY(-8px) rotate(-45deg);
 }
 
-/* --- Hero Section --- */
+
 .hero {
     height: 100vh;
     position: relative;
@@ -179,7 +174,6 @@ h3 {
     border: 1px solid rgba(255, 255, 255, 0.1);
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
     max-width: 800px;
-    /* Анимация свечения перенесена в класс загрузки, чтобы не конфликтовать */
 }
 
 .hero-content h1 {
@@ -205,7 +199,6 @@ h3 {
     display: inline-block;
     margin-top: 25px;
     transition: all 0.3s ease;
-    /* Плавнее */
     text-transform: uppercase;
     letter-spacing: 1px;
 }
@@ -216,7 +209,6 @@ h3 {
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
 }
 
-/* --- Секции --- */
 .menu-section {
     padding: 5rem 5%;
 }
@@ -238,14 +230,12 @@ h3 {
     gap: 2.5rem;
 }
 
-/* Карточки */
 .card {
     background: #fff;
     border-radius: 15px;
     overflow: hidden;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
     transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
-    /* Очень модная пружинистая анимация */
     display: flex;
     flex-direction: column;
 }
@@ -258,7 +248,6 @@ h3 {
 
 .card:hover {
     transform: translateY(-15px) scale(1.02);
-    /* Чуть больше движение вверх */
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
 }
 
@@ -267,7 +256,6 @@ h3 {
     background-size: cover;
     background-position: center;
     transition: transform 0.8s ease;
-    /* Медленный зум */
 }
 
 .card:hover .card-image {
@@ -328,7 +316,6 @@ h3 {
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
 
-/* Модальное окно */
 .modal {
     display: none;
     position: fixed;
@@ -342,7 +329,6 @@ h3 {
     justify-content: center;
     align-items: center;
     opacity: 0;
-    /* Для JS анимации */
     transition: opacity 0.3s ease;
 }
 
@@ -361,7 +347,6 @@ h3 {
     overflow-y: auto;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
     transform: scale(0.8);
-    /* Старт анимации уменьшен */
     transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
@@ -441,7 +426,6 @@ h3 {
     background: var(--accent);
 }
 
-/* Footer */
 footer {
     background: #1a1011;
     color: #ccc;
@@ -501,7 +485,6 @@ footer {
     font-size: 0.8rem;
 }
 
-/* Мобайл */
 @media (max-width: 768px) {
     .menu-toggle {
         display: block;
@@ -542,25 +525,18 @@ footer {
     }
 }
 
-
-/* --- !!! NEW ANIMATIONS BLOCK !!! --- */
-
-/* 1. Начальное скрытое состояние для скролл-элементов */
 .scroll-hidden {
     opacity: 0;
     transform: translateY(60px);
-    /* Смещены вниз */
     transition: opacity 0.8s ease-out, transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     will-change: opacity, transform;
 }
 
-/* 2. Состояние видимости (добавляется JS) */
 .scroll-visible {
     opacity: 1;
     transform: translateY(0);
 }
 
-/* 3. Анимация Hero при загрузке страницы */
 .animate-on-load {
     opacity: 0;
     animation: heroFadeIn 1.2s ease-out forwards;
@@ -577,6 +553,5 @@ footer {
         opacity: 1;
         transform: translateY(0) scale(1);
         box-shadow: 0 0 25px rgba(212, 163, 115, 0.4);
-        /* Включаем свечение в конце */
     }
 }
