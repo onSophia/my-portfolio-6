@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mama's Coffee | Portfolio SK</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Raleway:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">MAMA'S <span class="accent">COFFEE</span></div>
+        </div>
+
+        <ul class="nav-list">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#hot-drinks">Горячее</a></li>
+            <li><a href="#cold-drinks">Холодное</a></li>
+            <li><a href="#desserts">Десерты</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <div class="cart-btn" id="cart-btn">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count">0</span>
+            </div>
+
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content glass-card-hero animate-on-load">
+            <h1>Аромат <br> Уюта</h1>
+            <div class="separator">✻</div>
+            <p>Закажи онлайн — забери без очереди. <br> Твой идеальный перерыв начинается здесь.</p>
+            <a href="#hot-drinks" class="btn">Сделать заказ</a>
+        </div>
+    </header>
+
+    <section id="hot-drinks" class="menu-section">
+        <h2 class="section-title scroll-animate">Согревающие Напитки</h2>
+        <div class="grid-container" id="hot-container"></div>
+    </section>
+
+    <section id="cold-drinks" class="menu-section dark-bg">
+        <h2 class="section-title light-text scroll-animate">Освежающая Прохлада</h2>
+        <div class="grid-container" id="cold-container"></div>
+    </section>
+
+    <section id="desserts" class="menu-section">
+        <h2 class="section-title scroll-animate">Авторские Десерты</h2>
+        <div class="grid-container" id="dessert-container"></div>
+    </section>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Ваш заказ (Самовывоз)</h2>
+            <div id="cart-items" class="cart-items-container">
+                <p class="empty-msg">Корзина пуста</p>
+            </div>
+
+            <div class="cart-summary">
+                <div class="row">
+                    <span>Сумма заказа:</span>
+                    <span id="total-price">0 ₴</span>
+                </div>
+                <div class="row highlight">
+                    <span>Предоплата (20%):</span>
+                    <span id="prepayment-price">0 ₴</span>
+                </div>
+                <p class="note">*Оставшуюся сумму вы оплатите при получении</p>
+                <button class="checkout-btn" onclick="alert('Переход к платежной системе...')">Оплатить
+                    предоплату</button>
+            </div>
+        </div>
+    </div>
+
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Mama's Coffee</h3>
+                <p>Кофейня, где каждый десерт сделан как для своих. Уют, тепло и лучший кофе в городе.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Мы открыты</h3>
+                <p>Пн - Пт: 8:00 - 22:00</p>
+                <p>Сб - Вс: 9:00 - 23:00</p>
+                <p class="address">ул. Кофейная, д. 12</p>
+            </div>
+            <div class="footer-col">
+                <h3>Контакты</h3>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <p>+380 (99) 000-00-00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Mama's Coffee. Created for Portfolio.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
